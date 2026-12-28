@@ -1,3 +1,7 @@
+# Rducks 0.1.3
+
+* CRAN resubmission of 0.1.2, which was not published. The DESCRIPTION Title and Description now put 'DuckDB', 'UDFs' and 'nanomsg next generation' in single quotes, as the CRAN reviewer asked. No code changes.
+
 # Rducks 0.1.2
 
 * Rducks is licensed under `LGPL (>= 2)`. The bundled NNG and Mbed TLS sources keep their own licenses, listed in `inst/LICENSE.note`.

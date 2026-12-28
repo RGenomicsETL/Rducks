@@ -1,6 +1,6 @@
 Package: Rducks
-Title: Register R User-Defined Functions in DuckDB
-Version: 0.1.2
+Title: Register R User-Defined Functions in 'DuckDB'
+Version: 0.1.3
 Authors@R: c(
     person(given = "Sounkou Mahamane", family = "Toure",
     email = "sounkoutoure@gmail.com", role = c("aut", "cre")),
@@ -11,11 +11,11 @@ Authors@R: c(
     comment = "Mbed TLS copyright holders for bundled vendored Mbed TLS")
   )
 Description: R package and 'DuckDB' extension bridge for registering R
-    functions as 'DuckDB' user-defined functions (UDFs). The package is
+    functions as 'DuckDB' user-defined functions ('UDFs'). The package is
     designed around a loaded 'DuckDB' extension, declarative type descriptors,
     direct native vector marshalling, and explicit execution discipline for safe
     interaction with R from 'DuckDB' execution. The inter-process worker
-    transport uses vendored 'NNG' (nanomsg next generation).
+    transport uses vendored 'NNG' ('nanomsg next generation').
 License: LGPL (>= 2)
 Copyright: See inst/LICENSE.note for bundled third-party copyright and
     licensing details.
