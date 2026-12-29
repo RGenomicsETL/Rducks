@@ -74,7 +74,7 @@ stream
 #> <0 rows> (or 0-length row.names)
 #> 
 #> $state
-#> <environment: 0x5bc53310aa40>
+#> <environment: 0x55bbbad619a0>
 #> 
 #> attr(,"class")
 #> [1] "rducks_table_stream"
