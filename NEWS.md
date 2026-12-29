@@ -1,3 +1,7 @@
+# Rducks 0.1.3
+
+* Quote `'DuckDB'`, `'UDFs'`, and `'nanomsg next generation'` in `DESCRIPTION`.
+
 # Rducks 0.1.2
 
 * Rducks is licensed under `LGPL (>= 2)`. The bundled NNG and Mbed TLS sources keep their own licenses, listed in `inst/LICENSE.note`.
